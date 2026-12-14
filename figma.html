@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прототипы Figma — Алишер Ескендиров</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AE</span>
+        <span>Алишер Ескендиров</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="blender.html">Blender</a>
+        <a href="figma.html" class="active">Figma</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="tech.html">HTML &amp; CSS</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Тема">🌙</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> / Figma</div>
+        <h1>Прототипы в Figma</h1>
+        <p>Три моих проекта. Для каждого — минимум три экрана, описание и ссылка на интерактивный прототип.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Project 1 -->
+        <article class="block" style="margin-bottom: 20px;">
+          <div class="block-body">
+            <h2>Проект 1: Приют для животных</h2>
+            <p><strong>Назначение:</strong> приложение приюта животных, где можно найти подходящего питомца и забрать его.</p>
+            <p>
+              <strong>Ссылка на прототип:</strong>
+              <a href="https://www.figma.com/design/E8IWrBkEMokMoOgUhvvROz/1ra?node-id=0-1&t=Ekjj9ck1rRb143qu-1" target="_blank" rel="noopener noreferrer">Открыть в Figma</a>
+            </p>
+
+            <h3>Основные экраны</h3>
+            <div class="gallery">
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-1-1.png" alt="Приют для животных — экран 1">
+                <div class="gallery-body"><p class="text-muted">Главный экран / список животных.</p></div>
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-1-2.png" alt="Приют для животных — экран 2">
+                <div class="gallery-body"><p class="text-muted">Карточка питомца / детали.</p></div>
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-1-3.png" alt="Приют для животных — экран 3">
+                <div class="gallery-body"><p class="text-muted">Заявка / итог оформления.</p></div>
+              </div>
+            </div>
+
+            <h3 class="mt-2">Взаимодействие</h3>
+            <ul class="steps">
+              <li class="step"><span class="step-num">→</span><p>С главного экрана пользователь выбирает животное и переходит к карточке.</p></li>
+              <li class="step"><span class="step-num">→</span><p>С карточки можно подать заявку и перейти к итоговому экрану.</p></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="block" style="margin-bottom: 20px;">
+          <div class="block-body">
+            <h2>Проект 2: Приложение доставки пиццы</h2>
+            <p><strong>Назначение:</strong>Легкий дизайн мобильного приложения для доставки пиццы</p>
+            <p>
+              <strong>Ссылка на дизайн:</strong>
+              <a href="https://www.figma.com/design/CShGDV8vQVNOmAyAA9yaFR/Untitled?node-id=0-1&t=VhdySyJf3x1EEt2u-1" target="_blank" rel="noopener noreferrer">Открыть в Figma</a>
+            </p>
+
+            <h3>Основные экраны</h3>
+            <div class="gallery">
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-2-1.png" alt="Проект 2 — экран 1">
+                <div class="gallery-body"><p class="text-muted">Экран меню.</p></div>
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-2-2.png" alt="Проект 2 — экран 2">
+                <div class="gallery-body"><p class="text-muted">Экран корзины.</p></div>
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-2-3.png" alt="Проект 2 — экран 3">
+                <div class="gallery-body"><p class="text-muted">Экран доставки.</p></div>
+              </div>
+            </div>
+
+            <h3 class="mt-2">Взаимодействие</h3>
+            <ul class="steps">
+              <li class="step"><span class="step-num">→</span><p>Пользователь может добавить в корзину пиццу, и заказать ее отслеживая доставку</p></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="block">
+          <div class="block-body">
+            <h2>Проект 3: Финансовое приложение</h2>
+            <p><strong>Назначение:</strong> мобильное приложение для управления финансами</p>
+            <p>
+              <strong>Ссылка на прототип:</strong>
+              <a href="https://www.figma.com/design/T8LLqxIW05ZpWoYE2iWOJQ/%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5?node-id=7020-3430&t=m3hgcvhxv7lSC3CH-1" 
+target="_blank" rel="noopener noreferrer">Открыть в Figma</a>
+            </p>
+
+            <h3>Основные экраны</h3>
+            <div class="gallery">
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-3-1.png" alt="Проект 3 — экран 1">
+                <div class="gallery-body"><p class="text-muted">Основной экран.</p></div>
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-3-2.png" alt="Проект 3 — экран 2">
+                <div class="gallery-body"><p class="text-muted">Экран аналитики.</p></div>
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/figma-3-3.png" alt="Проект 3 — экран 3">
+                <div class="gallery-body"><p class="text-muted">Экран аккаунта.</p></div>
+              </div>
+            </div>
+
+            <h3 class="mt-2">Взаимодействие</h3>
+            <ul class="steps">
+              <li class="step"><span class="step-num">→</span><p>Пользователь может посмотреть общий баланс и аналитику трат по категориям</p></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Алишер Ескендиров</h4>
+          <p>Студент специальности «Веб-дизайн», группа WD-2-135.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="works.html">Учебные работы</a></li>
+            <li><a href="blender.html">Blender</a></li>
+            <li><a href="figma.html">Figma</a></li>
+            <li><a href="uxui.html">UX/UI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ещё</h4>
+          <ul>
+            <li><a href="tech.html">HTML &amp; CSS</a></li>
+            <li><a href="index.html">Главная</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Алишер Ескендиров · WD-2-135 · 2026 · Учебный проект
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

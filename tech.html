@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML и CSS — Алишер Ескендиров</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AE</span>
+        <span>Алишер Ескендиров</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="blender.html">Blender</a>
+        <a href="figma.html">Figma</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="tech.html" class="active">HTML &amp; CSS</a>
+</nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Тема">🌙</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> / HTML &amp; CSS</div>
+        <h1>Использованные HTML и CSS</h1>
+        <p>Элементы и свойства, на которых построен сайт-портфолио.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container" data-tabs>
+        <div class="tabs">
+          <button type="button" class="tab-btn active" data-tab="tab-html">HTML</button>
+          <button type="button" class="tab-btn" data-tab="tab-css">CSS</button>
+          <button type="button" class="tab-btn" data-tab="tab-js">JavaScript</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-html">
+          <h2>HTML-элементы (более 10)</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Элемент</th><th>Назначение</th><th>Пример на сайте</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>&lt;header&gt;</code></td><td>Шапка страницы</td><td>Логотип и навигация</td></tr>
+                <tr><td><code>&lt;nav&gt;</code></td><td>Блок навигации</td><td>Меню разделов</td></tr>
+                <tr><td><code>&lt;main&gt;</code></td><td>Основное содержимое</td><td>Контент страницы</td></tr>
+                <tr><td><code>&lt;section&gt;</code></td><td>Тематический раздел</td><td>Блоки «О себе», карточки</td></tr>
+                <tr><td><code>&lt;article&gt;</code></td><td>Самостоятельный материал</td><td>Карточки работ, принципы UX</td></tr>
+                <tr><td><code>&lt;footer&gt;</code></td><td>Подвал сайта</td><td>ФИО, группа, год</td></tr>
+                <tr><td><code>&lt;details&gt;</code> / <code>&lt;summary&gt;</code></td><td>Раскрывающийся блок</td><td>Учебные работы</td></tr>
+                <tr><td><code>&lt;table&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></td><td>Табличные данные</td><td>Сравнение ОС, антивирусов</td></tr>
+                <tr><td><code>&lt;button&gt;</code></td><td>Действие пользователя</td><td>Тема, фильтры, меню</td></tr>
+                <tr><td><code>&lt;input&gt;</code></td><td>Поле ввода</td><td>Поиск по учебным работам</td></tr>
+                <tr><td><code>&lt;div&gt;</code> / <code>&lt;span&gt;</code></td><td>Вёрстка и мелкие фрагменты</td><td>Сетки, чипы, иконки</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <pre>&lt;header class="site-header"&gt;
+  &lt;nav class="nav" id="mainNav"&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;...&lt;/main&gt;
+&lt;footer class="site-footer"&gt;...&lt;/footer&gt;</pre>
+        </div>
+
+        <div class="tab-panel" id="tab-css">
+          <h2>CSS-свойства (более 10)</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Свойство</th><th>За что отвечает</th><th>Влияние на сайт</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>display: flex / grid</code></td><td>Раскладка</td><td>Шапка, карточки, футер, галереи</td></tr>
+                <tr><td><code>gap</code></td><td>Отступы между элементами flex/grid</td><td>Равномерные промежутки без «костылей»</td></tr>
+                <tr><td><code>color</code> / <code>background</code></td><td>Цвет текста и фона</td><td>Темы, контраст, акцент</td></tr>
+                <tr><td><code>border-radius</code></td><td>Скругление углов</td><td>Современный мягкий вид карточек и кнопок</td></tr>
+                <tr><td><code>box-shadow</code></td><td>Тень</td><td>Глубина карточек и модальных окон</td></tr>
+                <tr><td><code>padding</code> / <code>margin</code></td><td>Внутренние и внешние отступы</td><td>Воздух между блоками</td></tr>
+                <tr><td><code>position: sticky</code></td><td>Фиксация при прокрутке</td><td>Шапка всегда доступна</td></tr>
+                <tr><td><code>max-width</code></td><td>Ограничение ширины</td><td>Читаемая колонка контента</td></tr>
+                <tr><td><code>transition</code></td><td>Плавность изменений</td><td>Hover кнопок и карточек</td></tr>
+                <tr><td><code>@media</code></td><td>Адаптив</td><td>Меню и сетки на смартфоне</td></tr>
+                <tr><td><code>--custom-properties</code></td><td>CSS-переменные</td><td>Единая палитра и переключение темы</td></tr>
+                <tr><td><code>backdrop-filter</code></td><td>Размытие фона</td><td>Полупрозрачная шапка</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <pre>:root {
+  --accent: #0d9488;
+  --bg: #f6f7f9;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}</pre>
+        </div>
+
+        <div class="tab-panel" id="tab-js">
+      <h2>JavaScript на сайте</h2>
+<p>Интерактив реализован в файле <code>js/main.js</code>:</p>
+
+<div class="steps">
+  <div class="step">
+    <span class="step-num">1</span>
+    <p><strong>Тема</strong> — переключение <code>light/dark</code>, сохранение выбора в <code>localStorage</code>.</p>
+  </div>
+
+  <div class="step">
+    <span class="step-num">2</span>
+    <p><strong>Фильтры и поиск</strong> — мгновенная фильтрация карточек по категории и ключевым словам.</p>
+  </div>
+
+  <div class="step">
+    <span class="step-num">3</span>
+    <p><strong>Навигация и вкладки</strong> — адаптивное бургер-меню, автоподсветка активной страницы и переключение вкладок HTML/CSS/JS.</p>
+  </div>
+
+  <div class="step">
+    <span class="step-num">4</span>
+    <p><strong>Лайтбокс галереи</strong> — полноэкранный просмотр изображений по клику, закрытие по фону, кнопке или клавише <code>Esc</code>.</p>
+  </div>
+</div>
+
+<p class="mt-2">Скрипт подключён на всех страницах из файла <code>js/main.js</code>.</p>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Алишер Ескендиров</h4>
+          <p>Студент специальности «Веб-дизайн», группа WD-2-135.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="works.html">Учебные работы</a></li>
+            <li><a href="blender.html">Blender</a></li>
+            <li><a href="figma.html">Figma</a></li>
+            <li><a href="uxui.html">UX/UI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ещё</h4>
+          <ul>
+            <li><a href="tech.html">HTML &amp; CSS</a></li>
+            <li>
+</li>
+            <li><a href="index.html">Главная</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Алишер Ескендиров · WD-2-135 · 2026 · Учебный проект
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

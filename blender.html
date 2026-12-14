@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('portfolio_theme') || 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <style>
+    html { background: #f6f7f9; }
+    html[data-theme="dark"] { background: #0b1220; }
+
+</style>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Работы в Blender — Алишер Ескендиров</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AE</span>
+        <span>Алишер Ескендиров</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="blender.html" class="active">Blender</a>
+        <a href="figma.html">Figma</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="tech.html">HTML &amp; CSS</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Тема">🌙</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> / Blender</div>
+        <h1>Работы в Blender</h1>
+        <p>3D-модели: описание, инструменты, этапы создания и изображения с разных ракурсов.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Model 1 -->
+        <article class="block" style="margin-bottom: 20px;">
+          <div class="block-body">
+            <h2>Кухня</h2
+            <p><strong>Краткое описание:</strong> кухонная гарнитура со шкафчиками. столешница с раковиной и краном. холодильник и стол.</p>
+
+            <h3>Изображения</h3>
+            <div class="gallery">
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-1-1.png" alt="Модель 1 — ракурс 1">
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-1-2.png" alt="Модель 1 — ракурс 2">
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-1-3.png" alt="Модель 1 — ракурс 3">
+              </div>
+            </div>
+
+            <h3 class="mt-2">Инструменты и элементы Blender</h3>
+            <div class="tag-list">
+              <span class="tag">Mesh Primitives</span>
+              <span class="tag">Edit Mode</span>
+              <span class="tag">Lighting</span>
+            </div>
+
+            <h3 class="mt-2">Основные этапы создания</h3>
+            <div class="steps">
+              <div class="step"><span class="step-num">1</span><p>Этап 1 - блокинг формы примитивами</p></div>
+              <div class="step"><span class="step-num">2</span><p>Этап 2 - моделирование базовых форм</p></div>
+              <div class="step"><span class="step-num">3</span><p>Этап 3 - простые материалы и освещение</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Model 2 -->
+        <article class="block" style="margin-bottom: 20px;">
+          <div class="block-body">
+            <h2>Glock</h2>
+            <p><strong>Краткое описание:</strong>low-poly модель пистолета</p>
+
+            <h3>Изображения</h3>
+            <div class="gallery">
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-2-1.webp" alt="Модель 2  ракурс 1">
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-2-2.webp" alt="Модель 2  ракурс 2">
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-2-3.webp" alt="Модель 2  ракурс 3">
+              </div>
+            </div>
+
+            <h3 class="mt-2">Инструменты и элементы Blender</h3>
+            <div class="tag-list">
+              <span class="tag">Meshing</span> <span class="tag">Modifiers</span> <span class="tag">Shaders</span> <span class="tag">Render</span>
+            </div> 
+
+            <h3 class="mt-2">Основные этапы создания</h3>
+            <div class="steps">
+              <div class="step"><span class="step-num">1</span><p>блокинг примитивами</p></div>
+              <div class="step"><span class="step-num">2</span><p>детализация геометрии</p></div>
+              <div class="step"><span class="step-num">3</span><p>окружение и шейдинг</p></div>
+<div class="step"><span class="step-num">4</span><p>постановка света, камера и рендер</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Model 3 -->
+        <article class="block">
+          <div class="block-body">
+            <h2>Винтажная лампа</h2>
+            <p><strong>Краткое описание:</strong>Сцена с винтажной керосиновой лампой в классическом интерьере</p>
+
+            <h3>Изображения</h3>
+            <div class="gallery">
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-3-1.webp" alt="Модель 3 — ракурс 1">
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-3-2.webp" alt="Модель 3 — ракурс 2">
+              </div>
+              <div class="gallery-item">
+                <img class="gallery-img" src="assets/blender-3-3.webp" alt="Модель 3 — ракурс 3">
+              </div>
+            </div>
+
+            <h3 class="mt-2">Инструменты и элементы Blender</h3>
+            <div class="tag-list">
+              <span class="tag">Screw</span> <span class="tag">Solidify</span> <span class="tag">Subd</span> <span class="tag">Glass BDSF</span>
+            </div>
+
+            <h3 class="mt-2">Основные этапы создания</h3>
+            <div class="steps">
+              <div class="step"><span class="step-num">1</span><p>Моделирование контура вершинами с применением screw </p></div>
+              <div class="step"><span class="step-num">2</span><p>Создание фитиля и пламени</p></div>
+              <div class="step"><span class="step-num">3</span><p>Интерьер, настройка шейдинга</p></div>
+<div class="step"><span class="step-num">4</span><p>Постановка света и рендер</p></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Алишер Ескендиров</h4>
+          <p>Студент специальности «Веб-дизайн», группа WD-2-135.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="works.html">Учебные работы</a></li>
+            <li><a href="blender.html">Blender</a></li>
+            <li><a href="figma.html">Figma</a></li>
+            <li><a href="uxui.html">UX/UI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ещё</h4>
+          <ul>
+            <li><a href="tech.html">HTML &amp; CSS</a></li>
+            <li><a href="index.html">Главная</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Алишер Ескендиров · WD-2-135 · 2026 · Учебный проект
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

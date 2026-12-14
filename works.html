@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учебные работы — Алишер Ескендиров</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AE</span>
+        <span>Алишер Ескендиров</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="works.html" class="active">Учебные работы</a>
+        <a href="blender.html">Blender</a>
+        <a href="figma.html">Figma</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="tech.html">HTML &amp; CSS</a>
+</nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Тема">🌙</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> / Учебные работы</div>
+        <h1>Результаты учебных заданий</h1>
+        <p>Материалы по темам: безопасность, операционные системы, оборудование и информационная защита.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="Поиск по работам..." aria-label="Поиск">
+        </div>
+        <div class="filters">
+          <button type="button" class="filter-btn active" data-filter="all">Все</button>
+          <button type="button" class="filter-btn" data-filter="safety">Безопасность</button>
+          <button type="button" class="filter-btn" data-filter="os">ОС и ПО</button>
+          <button type="button" class="filter-btn" data-filter="hardware">Оборудование</button>
+          <button type="button" class="filter-btn" data-filter="security">Инф. безопасность</button>
+        </div>
+        <p id="filterEmpty" class="text-muted hidden">Ничего не найдено по выбранному запросу.</p>
+
+        <!-- SAFETY -->
+        <div data-category="safety">
+          <h2 class="mb-2">Техника безопасности и охрана труда</h2>
+
+          <details class="block" open>
+            <summary>Ключевые принципы безопасной работы за ПК</summary>
+            <div class="block-body">
+              <p>Краткий свод правил для организации рабочего места и снижения рисков.</p>
+              <div class="steps">
+                <div class="step"><span class="step-num">1</span><p><strong>Организация пространства</strong> — на столе нет лишних предметов, провода уложены безопасно.</p></div>
+                <div class="step"><span class="step-num">2</span><p><strong>Эргономика</strong> — опора для спины, монитор на расстоянии 50–70 см, ступни на полу.</p></div>
+                <div class="step"><span class="step-num">3</span><p><strong>Освещение</strong> — равномерный свет без бликов на экране.</p></div>
+                <div class="step"><span class="step-num">4</span><p><strong>Электробезопасность</strong> — исправные кабели, без перегрузки розеток, свободная вентиляция корпуса.</p></div>
+                <div class="step"><span class="step-num">5</span><p><strong>Режим работы</strong> — регулярные перерывы для глаз и осанки.</p></div>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- OS -->
+        <div data-category="os">
+          <h2 class="mb-2 mt-2">Операционные системы и программное обеспечение</h2>
+
+          <details class="block">
+            <summary>Сравнение основных операционных систем</summary>
+            <div class="block-body">
+              <p>Результат сравнительного анализа Windows 11, macOS, Ubuntu и ChromeOS.</p>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Параметр</th>
+                      <th>Windows 11</th>
+                      <th>macOS</th>
+                      <th>Ubuntu</th>
+                      <th>ChromeOS</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Разработчик</td><td>Microsoft</td><td>Apple</td><td>Canonical</td><td>Google</td></tr>
+                    <tr><td>Тип ядра</td><td>Гибридное (NT)</td><td>Гибридное (XNU)</td><td>Linux</td><td>Linux</td></tr>
+                    <tr><td>Лицензия</td><td>Проприетарная</td><td>Проприетарная</td><td>Свободная</td><td>Проприетарная</td></tr>
+                    <tr><td>Аудитория</td><td>Массовый рынок, бизнес</td><td>Экосистема Apple</td><td>Серверы, разработка</td><td>Образование, лёгкие задачи</td></tr>
+                    <tr><td>Пакетный менеджер</td><td>Store + winget</td><td>App Store + Homebrew</td><td>apt</td><td>Play Store + Linux</td></tr>
+                    <tr><td>Игровой потенциал</td><td>Высокий</td><td>Средний</td><td>Средний (Proton)</td><td>Низкий</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Системные требования современных ОС</summary>
+            <div class="block-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>ОС</th><th>Процессор</th><th>ОЗУ</th><th>Накопитель</th><th>Особенности</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Windows 11</td><td>1 ГГц+, 2+ ядра, 64-bit, TPM 2.0</td><td>4 ГБ (лучше 8+)</td><td>64 ГБ+</td><td>UEFI, Secure Boot</td></tr>
+                    <tr><td>macOS</td><td>Apple Silicon / Intel</td><td>8 ГБ+</td><td>256 ГБ+</td><td>Только железо Apple</td></tr>
+                    <tr><td>Ubuntu</td><td>2 ГГц, 2 ядра, 64-bit</td><td>4 ГБ (8+ комфортно)</td><td>25 ГБ+</td><td>UEFI рекомендуется</td></tr>
+                    <tr><td>ChromeOS</td><td>Intel / AMD / ARM</td><td>4 ГБ+</td><td>16–32 ГБ</td><td>Часто предустановлена</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Алгоритм подготовки ПК к установке ОС</summary>
+            <div class="block-body">
+              <div class="steps">
+                <div class="step"><span class="step-num">1</span><p>Резервное копирование важных данных.</p></div>
+                <div class="step"><span class="step-num">2</span><p>Проверка совместимости (TPM, Secure Boot, драйверы).</p></div>
+                <div class="step"><span class="step-num">3</span><p>Обновление BIOS/UEFI при необходимости.</p></div>
+                <div class="step"><span class="step-num">4</span><p>Создание загрузочной флешки (Media Creation Tool, Rufus, Ventoy).</p></div>
+                <div class="step"><span class="step-num">5</span><p>Настройка порядка загрузки, отключение Fast Boot.</p></div>
+                <div class="step"><span class="step-num">6</span><p>Проверка состояния диска (SMART).</p></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Сравнение файловых систем</summary>
+            <div class="block-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>ФС</th><th>ОС</th><th>Журнал</th><th>Макс. файл</th><th>Особенности</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>NTFS</td><td>Windows</td><td>Да</td><td>16 ЭБ</td><td>Права, сжатие, шифрование</td></tr>
+                    <tr><td>exFAT</td><td>Windows / кросс</td><td>Нет</td><td>16 ЭБ</td><td>Флешки и внешние диски</td></tr>
+                    <tr><td>APFS</td><td>macOS</td><td>Да</td><td>8 ЭБ</td><td>Снимки, клоны</td></tr>
+                    <tr><td>ext4</td><td>Linux</td><td>Да</td><td>16 ТБ</td><td>Стандарт для Linux</td></tr>
+                    <tr><td>Btrfs</td><td>Linux</td><td>Да</td><td>16 ЭБ</td><td>Снимки, RAID, сжатие</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Сравнение антивирусных программ</summary>
+            <div class="block-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Функция</th><th>Bitdefender</th><th>Kaspersky</th><th>ESET</th><th>Microsoft Defender</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Защита в реальном времени</td><td>Отличная</td><td>Отличная</td><td>Отличная</td><td>Хорошая</td></tr>
+                    <tr><td>Поведенческий анализ</td><td>Очень сильный</td><td>Очень сильный</td><td>Сильный</td><td>Средний+</td></tr>
+                    <tr><td>Веб-защита</td><td>Отличная</td><td>Отличная</td><td>Хорошая</td><td>Хорошая</td></tr>
+                    <tr><td>Нагрузка на систему</td><td>Средняя</td><td>Низкая</td><td>Низкая</td><td>Низкая</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="note">Вывод: коммерческие решения дают более глубокую эвристику; Defender достаточен при аккуратной работе и обновлениях.</div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Лицензионное и нелицензионное ПО</summary>
+            <div class="block-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Критерий</th><th>Лицензионное</th><th>Нелицензионное</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Законность</td><td>Легально</td><td>Нарушение авторских прав</td></tr>
+                    <tr><td>Обновления</td><td>Официальные</td><td>Часто отсутствуют</td></tr>
+                    <tr><td>Риск вредоносного ПО</td><td>Минимальный</td><td>Высокий</td></tr>
+                    <tr><td>Поддержка</td><td>Есть</td><td>Нет</td></tr>
+                    <tr><td>Стабильность</td><td>Высокая</td><td>Непредсказуемая</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- HARDWARE -->
+        <div data-category="hardware">
+          <h2 class="mb-2 mt-2">Компьютерное оборудование и периферия</h2>
+
+          <details class="block">
+            <summary>Сборки ПК для разных задач</summary>
+            <div class="block-body">
+              <p>Три конфигурации: студент, бухгалтер, веб-разработчик (ориентировочные цены в тенге).</p>
+
+              <h3>ПК для студента (~380 тыс. ₸)</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Компонент</th><th>Пример</th><th>Зачем</th></tr></thead>
+                  <tbody>
+                    <tr><td>Процессор</td><td>Ryzen 5 8500G</td><td>Встроенная графика, учёба и браузер</td></tr>
+                    <tr><td>ОЗУ</td><td>16 ГБ DDR5</td><td>Многозадачность</td></tr>
+                    <tr><td>SSD</td><td>1 ТБ NVMe</td><td>Система и файлы</td></tr>
+                    <tr><td>БП / корпус</td><td>400 Вт, тихий корпус</td><td>Достаточно для iGPU</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3>ПК для бухгалтера (~550 тыс. ₸)</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Компонент</th><th>Пример</th><th>Зачем</th></tr></thead>
+                  <tbody>
+                    <tr><td>ОЗУ</td><td>32 ГБ DDR5</td><td>Большие таблицы Excel / 1С</td></tr>
+                    <tr><td>SSD</td><td>2 ТБ NVMe</td><td>Базы и документы</td></tr>
+                    <tr><td>Корпус / кулер</td><td>С шумоизоляцией</td><td>Тихая работа в офисе</td></tr>
+                    <tr><td>ИБП</td><td>600–1000 ВА</td><td>Защита от скачков питания</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3>ПК для веб-разработчика (~950 тыс. ₸)</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Компонент</th><th>Пример</th><th>Зачем</th></tr></thead>
+                  <tbody>
+                    <tr><td>Процессор</td><td>Ryzen 7 7700</td><td>Сборка проектов, Docker</td></tr>
+                    <tr><td>ОЗУ</td><td>32 ГБ DDR5</td><td>Контейнеры и браузеры</td></tr>
+                    <tr><td>SSD</td><td>2 ТБ NVMe</td><td>Проекты и образы</td></tr>
+                    <tr><td>Видеокарта</td><td>RTX (опционально)</td><td>Figma, несколько мониторов</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Основные драйверы после установки ОС</summary>
+            <div class="block-body">
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Категория</th><th>Что ставить</th></tr></thead>
+                  <tbody>
+                    <tr><td>Чипсет</td><td>Intel / AMD Chipset</td></tr>
+                    <tr><td>Графика</td><td>NVIDIA / AMD / Intel</td></tr>
+                    <tr><td>Звук</td><td>Realtek или фирменный</td></tr>
+                    <tr><td>Сеть и Wi‑Fi</td><td>Драйвер адаптера</td></tr>
+                    <tr><td>Тачпад / клавиатура</td><td>Фирменные (ноутбуки)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Проверка клавиатуры и мыши</summary>
+            <div class="block-body">
+              <p>Практический результат тестирования периферии:</p>
+              <ul class="steps">
+                <li class="step"><span class="step-num">✓</span><p>Все клавиши регистрируются, нет залипаний, одновременное нажатие 3–4 клавиш работает.</p></li>
+                <li class="step"><span class="step-num">✓</span><p>Кнопки мыши и колесо работают без ложных двойных кликов, курсор перемещается плавно.</p></li>
+              </ul>
+              <div class="note">Для проверки использовались онлайн-тестеры клавиатуры и мыши.</div>
+            </div>
+          </details>
+        </div>
+
+        <!-- SECURITY -->
+        <div data-category="security">
+          <h2 class="mb-2 mt-2">Информационная безопасность</h2>
+
+          <details class="block">
+            <summary>Направления комплексной защиты информации</summary>
+            <div class="block-body">
+              <div class="steps">
+                <div class="step"><span class="step-num">1</span><p><strong>Организационные</strong> — политики, обучение, разграничение прав.</p></div>
+                <div class="step"><span class="step-num">2</span><p><strong>Технические</strong> — антивирус, firewall, шифрование, MFA, резервные копии.</p></div>
+                <div class="step"><span class="step-num">3</span><p><strong>Физические</strong> — контроль доступа, защита носителей.</p></div>
+                <div class="step"><span class="step-num">4</span><p><strong>Правовые</strong> — лицензии, требования к персональным данным.</p></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Правило резервного копирования 3-2-1</summary>
+            <div class="block-body">
+              <div class="note"><strong>3</strong> копии данных · <strong>2</strong> разных типа носителей · <strong>1</strong> копия вне основного места (облако / другой адрес).</div>
+              <div class="steps">
+                <div class="step"><span class="step-num">1</span><p>Ежедневно — важные рабочие файлы.</p></div>
+                <div class="step"><span class="step-num">2</span><p>Еженедельно — снимок пользовательских папок.</p></div>
+                <div class="step"><span class="step-num">3</span><p>Ежемесячно — образ системы; проверка восстановления.</p></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Настройка многофакторной аутентификации</summary>
+            <div class="block-body">
+              <div class="steps">
+                <div class="step"><span class="step-num">1</span><p>Открыть настройки безопасности аккаунта.</p></div>
+                <div class="step"><span class="step-num">2</span><p>Включить MFA / 2FA.</p></div>
+                <div class="step"><span class="step-num">3</span><p>Привязать приложение-аутентификатор (предпочтительнее SMS).</p></div>
+                <div class="step"><span class="step-num">4</span><p>Сохранить резервные коды отдельно от основного облака.</p></div>
+                <div class="step"><span class="step-num">5</span><p>Проверить вход с нового устройства.</p></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="block">
+            <summary>Типичные ошибки установки программ и ОС</summary>
+            <div class="block-body">
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Ошибка</th><th>Причина</th><th>Решение</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Нет библиотек (.NET, VC++)</td><td>Зависимости не установлены</td><td>Поставить с сайта Microsoft</td></tr>
+                    <tr><td>Несовместимость x86/x64</td><td>Неверная разрядность</td><td>Скачать нужную версию</td></tr>
+                    <tr><td>Нет прав администратора</td><td>Обычная учётная запись</td><td>Запуск от имени администратора</td></tr>
+                    <tr><td>Конфликт с антивирусом</td><td>Блокировка установщика</td><td>Временно ослабить защиту</td></tr>
+                    <tr><td>Мало места на диске</td><td>Заполнен системный раздел</td><td>Очистить диск</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Алишер Ескендиров</h4>
+          <p>Студент специальности «Веб-дизайн», группа WD-2-135.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="works.html">Учебные работы</a></li>
+            <li><a href="blender.html">Blender</a></li>
+            <li><a href="figma.html">Figma</a></li>
+            <li><a href="uxui.html">UX/UI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ещё</h4>
+          <ul>
+            <li><a href="tech.html">HTML &amp; CSS</a></li>
+            <li>
+</li>
+            <li><a href="index.html">Главная</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Алишер Ескендиров · WD-2-135 · 2026 · Учебный проект
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

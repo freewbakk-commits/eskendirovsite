@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX/UI принципы — Алишер Ескендиров</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AE</span>
+        <span>Алишер Ескендиров</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="works.html">Учебные работы</a>
+        <a href="blender.html">Blender</a>
+        <a href="figma.html">Figma</a>
+        <a href="uxui.html" class="active">UX/UI</a>
+        <a href="tech.html">HTML &amp; CSS</a>
+</nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Тема">🌙</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> / UX/UI</div>
+        <h1>Применение принципов UX/UI</h1>
+        <p>Как принципы интерфейса использованы в этом портфолио и при проектировании макетов.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <article class="principle">
+          <h3><span class="principle-num">1</span> Визуальная иерархия</h3>
+          <p><strong>Зачем:</strong> пользователь сначала видит главное, затем детали. Это ускоряет понимание страницы.</p>
+          <p><strong>Как применено:</strong> на главной крупный заголовок и приветственный блок задают приоритет; карточки разделов ниже по иерархии. На страницах работ заголовки тем выделены сильнее, чем текст внутри раскрывающихся блоков.</p>
+        </article>
+
+        <article class="principle">
+          <h3><span class="principle-num">2</span> Контрастность</h3>
+          <p><strong>Зачем:</strong> достаточный контраст текста и фона повышает читаемость и доступность.</p>
+          <p><strong>Как применено:</strong> тёмный текст на светлом фоне (и наоборот в тёмной теме). Акцентный цвет кнопок отличается от фона. Активный пункт меню и активный фильтр визуально выделяются заливкой.</p>
+        </article>
+
+        <article class="principle">
+          <h3><span class="principle-num">3</span> Единообразие элементов</h3>
+          <p><strong>Зачем:</strong> повторяющиеся паттерны снижают когнитивную нагрузку — интерфейс предсказуем.</p>
+          <p><strong>Как применено:</strong> одинаковая шапка и подвал на всех страницах, единый стиль кнопок, карточек и раскрывающихся блоков. Цвета и скругления заданы через CSS-переменные, чтобы стиль не «рассыпался».</p>
+        </article>
+
+        <article class="principle">
+          <h3><span class="principle-num">4</span> Удобная навигация</h3>
+          <p><strong>Зачем:</strong> пользователь должен быстро переходить между разделами и понимать, где находится.</p>
+          <p><strong>Как применено:</strong> горизонтальное меню с подсветкой текущей страницы; «хлебные крошки» на внутренних страницах; мобильное меню-бургер. На странице учебных работ — фильтры по темам и поиск.</p>
+        </article>
+
+        <article class="principle">
+          <h3><span class="principle-num">5</span> Читаемость и группировка</h3>
+          <p><strong>Зачем:</strong> длинный учебный материал нужно разбить на смысловые блоки, иначе страница утомляет.</p>
+          <p><strong>Как применено:</strong> контент разложен по тематическим разделам и сворачиваемым блокам; таблицы с понятными заголовками; короткие пояснения перед результатами. Межстрочный интервал и размер шрифта подобраны для комфортного чтения с экрана.</p>
+        </article>
+
+        <article class="principle">
+          <h3><span class="principle-num">6</span> Обратная связь при взаимодействии</h3>
+          <p><strong>Зачем:</strong> пользователь должен понимать, что действие принято системой.</p>
+          <p><strong>Как применено:</strong> переключение темы сразу меняет оформление; фильтры мгновенно скрывают и показывают карточки; активный пункт меню и активный фильтр визуально выделяются.</p>
+        </article>
+
+        <div class="note mt-2">
+          Эти же принципы планируются в прототипах Figma: единая сетка, контрастные CTA-кнопки,
+          понятная навигация между экранами и визуальный отклик на действия (состояния кнопок, переходы).
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Алишер Ескендиров</h4>
+          <p>Студент специальности «Веб-дизайн», группа WD-2-135.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="works.html">Учебные работы</a></li>
+            <li><a href="blender.html">Blender</a></li>
+            <li><a href="figma.html">Figma</a></li>
+            <li><a href="uxui.html">UX/UI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ещё</h4>
+          <ul>
+            <li><a href="tech.html">HTML &amp; CSS</a></li>
+            <li>
+</li>
+            <li><a href="index.html">Главная</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Алишер Ескендиров · WD-2-135 · 2026 · Учебный проект
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
